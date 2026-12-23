@@ -1,0 +1,43 @@
+flowchart TD
+    A["Four original variables"]
+    B["Shifted polynomial identity"]
+    C["Parameter on a line"]
+    D["Reconstruction after inversion"]
+    E["Polynomial coordinates over Laurent coefficients"]
+    F["Commuting partial derivatives"]
+    G["Intersection with the original ring"]
+    H["Ordinary derivatives in the added variables"]
+    I["Clearing denominators"]
+    J["Derivations on the original ring"]
+    K["Commutation and local nilpotence"]
+    L["Linear independence"]
+    M["Exact common kernel"]
+    N["Shared critical point"]
+    O["Exclusion of coordinates"]
+    P["Required family in every dimension"]
+    A -->|gives| B
+    A -->|defines| C
+    B -->|enables| D
+    D -->|yields| E
+    E -->|transports| F
+    C -->|detects| G
+    E -->|identifies| G
+    E -->|preserves| H
+    F -->|supplies| I
+    H -->|fixes added directions| J
+    I -->|gives remaining directions| J
+    J -->|implies| K
+    J -->|allows coordinate tests| L
+    J -->|preserves kernels| M
+    G -->|determines| M
+    B -->|gives| N
+    N -->|obstructs| O
+    M -->|identifies kernel elements| O
+    H -->|retains ordinary derivatives| P
+    K -->|supplies| P
+    L -->|supplies| P
+    O -->|completes| P
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class P result

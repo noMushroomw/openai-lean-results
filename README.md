@@ -1,6 +1,6 @@
 # OpenAI Math · Proofs in Graphs
 
-**6 official main results and 46 guides to individual lemmas.** Each guide pairs an original Lean file with an English explanation and a proof diagram. Open a main result to follow the construction through every project module it imports.
+**9 official main results and 46 guides to individual lemmas.** Each guide pairs an original Lean file with an English explanation and a proof diagram. Open a main result to follow the construction through every project module it imports.
 
 ## Main results
 
@@ -14,6 +14,9 @@ These targets are listed by their full declaration names in the [OpenAI Math cat
 | [A geometric action obstructed by three braid chains](proofs/ArtinCAT0/README.md) | [Main.lean](proofs/ArtinCAT0/Main.lean#L53-L61) | 20 |
 | [Twelve points on a circle defeat fifty colors](proofs/GrahamSpherical/README.md) | [Main.lean](proofs/GrahamSpherical/Main.lean#L23-L27) | 18 |
 | [Bounding the average sensitivity of a polynomial threshold](proofs/GotsmanLinial/README.md) | [Main.lean](proofs/GotsmanLinial/Main.lean#L123-L125) | 22 |
+| [Commuting derivations whose common kernel contains no coordinate](proofs/CommutingDerivations/README.md) | [OrdinaryExtraMain.lean](proofs/CommutingDerivations/OrdinaryExtraMain.lean#L25-L85) | 32 |
+| [Two kinds of convexity in the dual of a forest space](proofs/ForestSpace/README.md) | [Main.lean](proofs/ForestSpace/Main.lean#L16-L27) | 20 |
+| [Two ten-dimensional simplices beat one twenty-dimensional simplex](proofs/ProjectionCounterexample/README.md) | [Counterexample.lean](proofs/ProjectionCounterexample/Counterexample.lean#L96-L99) | 41 |
 
 ## Selected lemmas
 

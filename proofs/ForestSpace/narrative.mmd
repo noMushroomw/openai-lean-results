@@ -1,0 +1,42 @@
+flowchart TD
+    A["Forest segment norm"]
+    B["Full continuous dual"]
+    C["Reflexive tree components"]
+    D["Reflexive forest completion"]
+    E["Coordinate density and projections"]
+    F["Unit paths with weakly null increments"]
+    G["Failure of asymptotic uniform convexity"]
+    H["Shared correction at the boundary"]
+    I["Signed average estimate"]
+    J["Average modulus bound"]
+    K["Separated midpoints"]
+    L["Diamond graph distances"]
+    M["Distortion bound"]
+    N["Full dual theorem"]
+    A -->|defines| B
+    A -->|bounds segment lengths| C
+    A -->|splits tests| D
+    C -->|supplies reflexivity| D
+    B -->|supplies coordinates| E
+    D -->|represents functionals| E
+    B -->|gives path vectors| F
+    F -->|forces repeated gains| G
+    A -->|controls disjoint segments| H
+    H -->|cancels in pairs| I
+    B -->|supplies dual tests| I
+    E -->|approximates unit vectors| J
+    I -->|bounds averages| J
+    E -->|isolates a tail| K
+    I -->|controls separation| K
+    K -->|bounds parent edges| M
+    L -->|fixes the scale| M
+    B -->|gives infinite dimension| N
+    D -->|gives dual reflexivity| N
+    E -->|gives separability| N
+    G -->|rules out renorming| N
+    J -->|gives the modulus| N
+    M -->|bounds distortion| N
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class N result

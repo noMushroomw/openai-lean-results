@@ -1,0 +1,35 @@
+flowchart TD
+    A["Two candidate bodies"]
+    B["Simplex slice volumes"]
+    C["Visible facets"]
+    D["Facet coordinates"]
+    E["Negligible overlaps"]
+    F["Projected area factors"]
+    G["Directional shadow volumes"]
+    H["Cube and diagonal segment"]
+    I["Projection body identities"]
+    J["Volume by shearing"]
+    K["Exact ratio comparison"]
+    L["Failure of the universal bound"]
+    A -->|sets the domains| B
+    A -->|supplies inequalities| C
+    A -->|determines facet types| D
+    C -->|locates overlaps| E
+    D -->|gives transverse equations| E
+    D -->|supplies linear maps| F
+    B -->|gives parameter volumes| G
+    C -->|covers the shadow| G
+    E -->|permits addition| G
+    F -->|weights each facet| G
+    G -->|gives directional bounds| I
+    H -->|realizes the bounds| I
+    H -->|supplies the shape| J
+    B -->|gives original volumes| K
+    I -->|identifies both shapes| K
+    J -->|gives their volumes| K
+    A -->|verifies the witness| L
+    K -->|gives strict excess| L
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class L result
