@@ -1,0 +1,22 @@
+flowchart TD
+    A["Both segments lie in injectivity domains"]
+    B["Costs and action are differentiable nearby"]
+    C["Fix v and vary w"]
+    D["First cost stays constant"]
+    E["Second cost factors through Expₓ"]
+    F["Endpoint differential kills k"]
+    G["Identify the derivative on the slice"]
+    H["Derivative along (k,0) is zero"]
+    A -->|local costs| B
+    B -->|slice| C
+    C -->|fixed point| D
+    C -->|endpoint| E
+    E -->|chain rule| F
+    D -->|first term| G
+    E -->|second term| G
+    F -->|substitute| H
+    G -->|full action| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class H result

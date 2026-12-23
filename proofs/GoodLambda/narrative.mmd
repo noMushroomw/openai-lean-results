@@ -1,0 +1,19 @@
+flowchart TD
+    A["Maximal sets above t"]
+    B["A high witness meeting Q lies inside Q"]
+    C["Stopping condition gives a mean gap"]
+    D["Weak bound by the deviation integral"]
+    E["One point of E controls oscillation on Q"]
+    F["Local bound by γ times the measure of Q"]
+    G["Sum over disjoint stopping sets"]
+    A -->|nesting| B
+    B -->|threshold| C
+    C -->|apply gap| D
+    D -->|compare| F
+    E -->|bound integral| F
+    F -->|cancel and sum| G
+    A -->|disjoint cover| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,E given
+    class G result

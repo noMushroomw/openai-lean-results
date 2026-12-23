@@ -1,0 +1,20 @@
+flowchart TD
+    A["Scale p by r"]
+    B["Sum over segments to get β"]
+    C["Mean squared error η"]
+    D["Mean remainder θ"]
+    E["Mean cross product equals r²"]
+    F["Bound both parts of the tail"]
+    G["Combine the square roots"]
+    A -->|segment sums| B
+    B -->|error| C
+    B -->|remainder| D
+    B -->|atom average| E
+    C -->|error bound| F
+    D -->|reconstruction| F
+    F -->|concavity| G
+    E -->|total bound| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

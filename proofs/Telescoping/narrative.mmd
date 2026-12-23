@@ -1,0 +1,21 @@
+flowchart TD
+    A["Negative projection Nᵢ"]
+    B["No earlier active scale"]
+    C["Sum increments from the start"]
+    D["Last earlier active scale j"]
+    E["Use a shell concentration point"]
+    F["One increment at j covers the gap"]
+    G["Combine at the last active scale"]
+    H["Pass to the ball integral"]
+    A -->|initial case| B
+    B -->|telescope| C
+    A -->|later case| D
+    D -->|cancellation| E
+    E -->|bridge gap| F
+    C -->|initial bound| G
+    F -->|later bound| G
+    G -->|limit| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class H result

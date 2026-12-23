@@ -1,0 +1,21 @@
+flowchart TD
+    A["Topology induced by ι"]
+    B["Lift forbidden sets to proper closed sets"]
+    C["Pull back diagonals to detect collisions"]
+    D["Distinct rational points show D is proper"]
+    E["On a dense affine open choose aⱼ ≠ 0 in Iⱼ"]
+    F["One map avoids every zero"]
+    G["Project and reassemble the section"]
+    H["Get distinct points avoiding every forbidden set"]
+    A -->|lift| B
+    A -->|collisions| C
+    C -->|properness| D
+    B -->|forbidden sets| E
+    D -->|include diagonals| E
+    E -->|simultaneous choice| F
+    F -->|rational point| G
+    G -->|distinct then avoid| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class H result

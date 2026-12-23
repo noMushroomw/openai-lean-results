@@ -1,0 +1,17 @@
+flowchart TD
+    A["Choose j with 2ʲr above 1/2 and at most 1"]
+    B["Use power a on the low side"]
+    C["Use power −b on the high side"]
+    D["Geometric ratio 2⁻ᵃ"]
+    E["Geometric ratio 2⁻ᵇ with factor 2ᵇ"]
+    F["Add the two geometric bounds"]
+    A -->|upper bound| B
+    A -->|lower bound| C
+    B -->|step left| D
+    C -->|reverse inequality| E
+    D -->|sum| F
+    E -->|sum| F
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class F result

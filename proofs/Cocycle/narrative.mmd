@@ -1,0 +1,23 @@
+flowchart TD
+    A["Differentiate the identity at z = 0"]
+    B["Express the partial derivative using c"]
+    C["If p does not divide n subtract (c/n)Bₙ"]
+    D["For n = p use zero trace"]
+    E["For larger multiples of p compare coefficients"]
+    F["Vanishing partials force exponents divisible by p"]
+    G["Reduce the degree and substitute back"]
+    H["Conclude D = aBₙ"]
+    A -->|coefficient| B
+    B -->|divide| C
+    B -->|trace| D
+    B -->|digit formula| E
+    C -->|remainder| F
+    D -->|original series| F
+    E -->|original series| F
+    F -->|divisible case| G
+    F -->|zero remainder| H
+    G -->|restore exponents| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class H result

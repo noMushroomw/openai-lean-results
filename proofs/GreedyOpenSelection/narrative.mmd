@@ -1,0 +1,20 @@
+flowchart TD
+    A["Enumerate a countable basis"]
+    B["Choose one eligible set covering Bₙ if possible"]
+    C["Increasing finite families with countable union"]
+    D["A point in an open set still eligible at the end"]
+    E["Find Bₙ containing the point inside that set"]
+    F["An eligible candidate covered Bₙ at step n"]
+    G["The chosen open set contains the point"]
+    A -->|schedule| B
+    B -->|induction| C
+    C -->|consider point| D
+    D -->|openness| E
+    E -->|inclusion| F
+    C -->|restriction| F
+    B -->|selection rule| F
+    F -->|cover| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

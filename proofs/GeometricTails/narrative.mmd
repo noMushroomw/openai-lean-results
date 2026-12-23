@@ -1,0 +1,19 @@
+flowchart TD
+    A["Positive terms at least double"]
+    B["Reciprocals drop by at least half"]
+    C["Full series is summable"]
+    D["Geometric bound from j"]
+    E["Tail is summable"]
+    F["Compare infinite sums"]
+    G["Tail at most 2 divided by K of j"]
+    A -->|invert| B
+    B -->|compare| C
+    B -->|iterate| D
+    C -->|shift| E
+    D -->|bound| F
+    E -->|justify| F
+    F -->|sum| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

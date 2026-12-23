@@ -1,0 +1,19 @@
+flowchart TD
+    A["Active path with terminal cap nonzero at x"]
+    B["Centers and scales of prefixes"]
+    C["Check distances for direction comparison"]
+    D["Marked or above the energy threshold"]
+    E["Count bad levels using marks and energy"]
+    F["Compare adjacent directions at good levels"]
+    G["Include the start and combine"]
+    A -->|locate prefixes| B
+    B -->|distance bound| C
+    B -->|threshold| D
+    D -->|indicator bound| E
+    C -->|compare| F
+    E -->|sum| G
+    F -->|switching cost| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

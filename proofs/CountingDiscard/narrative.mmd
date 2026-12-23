@@ -1,0 +1,20 @@
+flowchart TD
+    A["Restrict the measure to A"]
+    B["The constant 1 lies in L²"]
+    C["The restricted norm lies in L²"]
+    D["Local integrability"]
+    E["Cauchy–Schwarz on A"]
+    F["Use the global square integral"]
+    G["Both conclusions"]
+    A -->|finite measure| B
+    A -->|restrict| C
+    C -->|finite measure| D
+    B -->|second factor| E
+    C -->|first factor| E
+    E -->|monotonicity| F
+    D -->|first claim| G
+    F -->|second claim| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

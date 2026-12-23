@@ -1,0 +1,20 @@
+flowchart TD
+    A["Uniform C¹ bounds on the basic quantities"]
+    B["Product rule bounds five coefficient groups"]
+    C["Coefficient times Hessian"]
+    D["Coefficient times defect"]
+    E["Three sums of n terms each"]
+    F["Add the absolute derivative bounds"]
+    G["Common constant times (1+5n)(D+S+Q)"]
+    A -->|two terms| B
+    B -->|one product| C
+    B -->|one product| D
+    B -->|three sums| E
+    C -->|add| F
+    D -->|add| F
+    E -->|add| F
+    F -->|factor| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

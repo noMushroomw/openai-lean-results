@@ -1,0 +1,23 @@
+flowchart TD
+    A["Four estimates at order zero"]
+    B["Assume all four at order k"]
+    C["Form the drift and defect source"]
+    D["Raise the order for D"]
+    E["Two factors of √D give D"]
+    F["Raise the order for T"]
+    G["Use first derivatives for the other two bounds"]
+    H["All four estimates at order k+1"]
+    A -->|induction| B
+    B -->|product rule| C
+    C -->|equation| D
+    B -->|weights| E
+    E -->|source| F
+    D -->|derivative bound| F
+    B -->|expand derivatives| G
+    D -->|combine| H
+    F -->|combine| H
+    G -->|combine| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class H result

@@ -1,0 +1,19 @@
+flowchart TD
+    A["Cover B by small relative balls"]
+    B["Finite disjoint clopen partition"]
+    C["Compact pieces in the ambient space"]
+    D["Disjoint open neighborhoods"]
+    E["A containing ball for each piece"]
+    F["Shrink inside both open sets"]
+    G["A cover with separated closures of diameter below ε"]
+    A -->|refine| B
+    B -->|include| C
+    C -->|separate| D
+    B -->|retain centers| E
+    D -->|keep apart| F
+    E -->|control size| F
+    F -->|take closures| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

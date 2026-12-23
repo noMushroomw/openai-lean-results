@@ -1,0 +1,20 @@
+flowchart TD
+    A["Induct on the number of blocks"]
+    B["Prefix ends in the old part"]
+    C["Prefix enters the new block"]
+    D["Add one then subtract ρ per U"]
+    E["Previous endpoint discrepancy below ρ"]
+    F["New endpoint discrepancy nonnegative"]
+    G["Both bounds hold for every prefix"]
+    A -->|case| B
+    A -->|case| C
+    C -->|block structure| D
+    D -->|maximum| E
+    D -->|minimum| F
+    E -->|upper bound| G
+    F -->|lower bound| G
+    B -->|induction| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

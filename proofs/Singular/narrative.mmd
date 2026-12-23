@@ -1,0 +1,21 @@
+flowchart TD
+    A["Quotient map q is onto"]
+    B["Choose a representative a"]
+    C["Pull the cover back to each compact square"]
+    D["Halve until below the Lebesgue number"]
+    E["Take one threshold for the finite support"]
+    F["Group subdivided pieces by open set"]
+    G["Subdivision descends through q"]
+    H["Use the same subdivided chain as a preimage"]
+    A -->|lift| B
+    B -->|each square| C
+    C -->|diameter| D
+    D -->|maximum| E
+    E -->|group| F
+    B -->|quotient| G
+    F -->|linearity| H
+    G -->|check preimage| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class H result

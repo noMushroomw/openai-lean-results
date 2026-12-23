@@ -1,0 +1,19 @@
+flowchart TD
+    A["Choose a common normal neighborhood"]
+    B["Invert the endpoint map to obtain f"]
+    C["Distances to the center give a squared identity"]
+    D["Pairwise distances control speed"]
+    E["Radial rigidity forces f to be linear"]
+    F["Identify the actual initial velocity"]
+    G["Rescale the flow to recover the curve"]
+    A -->|shrink interval| B
+    B -->|fix center| C
+    B -->|along curve| D
+    C -->|radial length| E
+    D -->|exclude turning| E
+    E -->|differentiate| F
+    F -->|reparametrize| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

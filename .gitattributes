@@ -1,0 +1,4 @@
+*.lean -text
+*.mmd text eol=lf
+*.md text eol=lf
+UPSTREAM_LICENSE -text

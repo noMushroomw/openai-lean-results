@@ -1,0 +1,19 @@
+flowchart TD
+    A["Disjoint union of tests and samples"]
+    B["Give test indices zero weight"]
+    C["Write the integral as a matrix sum"]
+    D["Weighted row sums are below one"]
+    E["Obtain the finite resolvent"]
+    F["Match columns to continuous solutions"]
+    G["Restrict to the test submatrix"]
+    A -->|keep indices| B
+    B -->|sample weights| C
+    C -->|row bound| D
+    D -->|finite theorem| E
+    D -->|uniqueness| F
+    E -->|identify columns| F
+    F -->|restrict| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

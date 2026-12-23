@@ -1,0 +1,20 @@
+flowchart TD
+    A["Halve the width at each scale"]
+    B["Choose exceptional sets by scale"]
+    C["Bound the measure of their union"]
+    D["Fix a center outside the union"]
+    E["Bound successive differences"]
+    F["Smoothed integrals approach ball integrals"]
+    G["Add the initial bound and all increments"]
+    A -->|by scale| B
+    B -->|subadditivity| C
+    C -->|common set| D
+    D -->|cancellation| E
+    A -->|decay| E
+    A -->|shrinking width| F
+    E -->|sum| G
+    F -->|limit| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

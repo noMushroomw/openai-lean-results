@@ -1,0 +1,20 @@
+flowchart TD
+    A["Choose θ to fit the sector"]
+    B["Set T cos θ = π+1"]
+    C["Exponential decay on both rays"]
+    D["Use M on the fixed arc"]
+    E["Choose the outer radius for this family"]
+    F["Both outer arcs together cost at most one"]
+    G["Combine all five contour pieces"]
+    A -->|set time| B
+    B -->|absorb growth| C
+    A -->|sector bound| D
+    B -->|decay| E
+    E -->|large radius| F
+    C -->|rays| G
+    D -->|fixed arc| G
+    F -->|outer arcs| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

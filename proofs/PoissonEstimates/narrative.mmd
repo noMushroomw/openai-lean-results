@@ -1,0 +1,21 @@
+flowchart TD
+    A["Assume the difference is too large"]
+    B["A small quadratic penalty preserves positivity"]
+    C["A pair attains the positive maximum"]
+    D["Distance strictly between zero and one"]
+    E["Lower bound on the Laplacian difference"]
+    F["Equation gives an upper bound at x and a lower bound at y"]
+    G["The two bounds contradict each other"]
+    H["Swap the points for the absolute value bound"]
+    A -->|keep margin| B
+    B -->|attainment| C
+    C -->|penalty saturates| D
+    D -->|differentiate| E
+    C -->|apply equation| F
+    E -->|lower bound| G
+    F -->|upper bound| G
+    G -->|contradiction| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class H result

@@ -1,0 +1,16 @@
+flowchart TD
+    A["Fix x and average over y"]
+    B["Expand the squared norm"]
+    C["Mean of q is zero"]
+    D["Mixed term vanishes"]
+    E["Average over x"]
+    F["Sum of the two mean squares"]
+    A -->|expand| B
+    B -->|average| D
+    C -->|cancel| D
+    D -->|remaining terms| E
+    E -->|constant term| F
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,C given
+    class F result

@@ -1,0 +1,21 @@
+flowchart TD
+    A["Choose a unit direction"]
+    B["Some linear term is positive"]
+    C["No linear term is positive"]
+    D["Positive weights and zero mean force all linear terms to vanish"]
+    E["Positive minimum on unit directions in the common kernel"]
+    F["The bound holds nearby"]
+    G["Compactness gives one radius"]
+    H["Scale back to h"]
+    A -->|case| B
+    A -->|case| C
+    C -->|positive weights| D
+    D -->|common kernel| E
+    B -->|continuity| F
+    E -->|weighted average| F
+    F -->|finite cover| G
+    G -->|rescale| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class H result

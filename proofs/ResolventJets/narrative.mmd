@@ -1,0 +1,23 @@
+flowchart TD
+    A["Truncate the source to fⱼ"]
+    B["Iterate the resolvent to obtain uⱼ,ₖ"]
+    C["Iterates increase and stay between zero and F"]
+    D["Diagonal and next iterates have the same limit"]
+    E["Local bounds yield a smooth limit"]
+    F["Pass to the limit in the equation"]
+    G["Each step preserves symmetry under J"]
+    H["Obtain the required solution E"]
+    A -->|construct| B
+    B -->|compare| C
+    C -->|squeeze| D
+    B -->|compactness| E
+    D -->|previous iterate| F
+    E -->|next iterate| F
+    B -->|isometry| G
+    F -->|equation| H
+    G -->|symmetry| H
+    C -->|bounds| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class H result

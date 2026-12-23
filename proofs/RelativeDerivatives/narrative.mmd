@@ -1,0 +1,20 @@
+flowchart TD
+    A["H ≤ (B+3)D"]
+    B["Choose a and set d = D − H/a"]
+    C["D/2 ≤ d ≤ D"]
+    D["Set f = E/a"]
+    E["Pair the drift inequalities"]
+    F["Bound f by a multiple of d"]
+    G["Recover the bound on E"]
+    A -->|choose scale| B
+    B -->|keep half| C
+    B -->|same scale| D
+    C -->|compare| E
+    D -->|negative term| E
+    E -->|global comparison| F
+    F -->|rescale| G
+    C -->|upper bound| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

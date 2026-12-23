@@ -1,0 +1,21 @@
+flowchart TD
+    A["Expand the drift equation"]
+    B["Zeroth order product at most S"]
+    C["Defect term at most 2D"]
+    D["Two defect derivative terms total at most 4nS"]
+    E["Matrix product term at most 4nKS"]
+    F["Apply the triangle inequality"]
+    G["Bound by a multiple of D + S"]
+    A -->|estimate| B
+    A -->|estimate| C
+    A -->|expand derivatives| D
+    A -->|sum indices| E
+    B -->|add| F
+    C -->|add| F
+    D -->|add| F
+    E -->|add| F
+    F -->|nonnegativity| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

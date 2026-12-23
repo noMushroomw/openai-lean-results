@@ -1,0 +1,20 @@
+flowchart TD
+    A["First factor and suffix"]
+    B["Change in the first factor"]
+    C["Original first factor times the suffix difference"]
+    D["First bound mB by induction"]
+    E["Apply the bound after a fixed increment"]
+    F["At most S+mD per position"]
+    G["Total at most mS+m²D"]
+    A -->|distribute| B
+    A -->|distribute| C
+    B -->|triangle inequality| D
+    C -->|induction| D
+    D -->|apply to suffix| E
+    E -->|insert original suffix| F
+    F -->|reapply bound| G
+    D -->|sum over positions| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

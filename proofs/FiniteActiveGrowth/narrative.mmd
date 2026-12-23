@@ -1,0 +1,20 @@
+flowchart TD
+    A["The barycenter lies in the convex hull"]
+    B["Both sets of vectors lie in the injectivity domain"]
+    C["Cost differences are twice continuously differentiable at zero"]
+    D["Weighted first derivatives cancel"]
+    E["Common kernel gives orthogonality"]
+    F["Weak MTW gives a positive average second derivative"]
+    G["Quadratic growth for the finite family"]
+    A -->|check domain| B
+    B -->|smoothness| C
+    C -->|differentiate| D
+    C -->|kernel directions| E
+    E -->|strict estimate| F
+    D -->|first order| G
+    F -->|second order| G
+    C -->|smoothness| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

@@ -1,0 +1,21 @@
+flowchart TD
+    A["Take short arcs on both sides of t"]
+    B["Build the piecewise energy B"]
+    C["The original path gives a local minimum"]
+    D["Position Q and velocity V in one chart"]
+    E["Stationarity and the covector relation along the graph"]
+    F["The full flow has injective differential"]
+    G["The position differential is injective"]
+    A -->|join arcs| B
+    B -->|minimality| C
+    A -->|same chart| D
+    B -->|differentiate| E
+    D -->|identify velocity| E
+    D -->|flow property| F
+    C -->|second order condition| G
+    E -->|graph relations| G
+    F -->|exclude kernel| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

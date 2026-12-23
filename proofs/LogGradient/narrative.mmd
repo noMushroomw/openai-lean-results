@@ -1,0 +1,20 @@
+flowchart TD
+    A["Set w equal to the squared gradient norm"]
+    B["M bounds w and the modified drift"]
+    C["Equation and trace inequality"]
+    D["Bochner lower bound"]
+    E["Eliminate the Hessian term"]
+    F["Compare on the whole space"]
+    G["Bound independent of M"]
+    A -->|initial bound| B
+    A -->|square| C
+    A -->|differentiate| D
+    C -->|upper bound| E
+    D -->|lower bound| E
+    B -->|boundedness| F
+    E -->|differential inequality| F
+    F -->|substitute| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

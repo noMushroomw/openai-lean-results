@@ -1,0 +1,23 @@
+flowchart TD
+    A["Choose ε within the local radii and time margins"]
+    B["Go back on one path and forward on the other"]
+    C["Upper bound via the meeting point"]
+    D["Lower bound from the common start"]
+    E["Exact distance of 2ε"]
+    F["Opposite gradients give one forward endpoint"]
+    G["Scale to time one"]
+    H["A common terminal gradient determines both states"]
+    I["Undo scaling and flow back"]
+    A -->|choose points| B
+    B -->|triangle| C
+    B -->|minimizing prefixes| D
+    C -->|upper| E
+    D -->|lower| E
+    E -->|local extension| F
+    F -->|same minimizers| G
+    G -->|local uniqueness| H
+    H -->|injectivity| I
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class I result

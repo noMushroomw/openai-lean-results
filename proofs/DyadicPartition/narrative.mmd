@@ -1,0 +1,20 @@
+flowchart TD
+    A["Compact interval inside V"]
+    B["Uniform neighborhood of radius δ"]
+    C["Cell widths 2⁻ⁿ tend to zero"]
+    D["Fix a level with width below δ"]
+    E["Pick s where the cell meets the interval"]
+    F["Every point of the cell is within δ of s"]
+    G["The entire cell lies in V"]
+    A -->|compactness| B
+    B -->|target width| D
+    C -->|choose level| D
+    D -->|choose cell| E
+    D -->|diameter| F
+    E -->|reference point| F
+    B -->|uniform radius| F
+    F -->|inclusion| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,C given
+    class G result

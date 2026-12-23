@@ -1,0 +1,17 @@
+flowchart TD
+    A["Swap coordinates on the antidiagonal"]
+    B["First moments agree"]
+    C["Second factorial moments agree"]
+    D["Expand the squared difference"]
+    E["Group matching weighted sums"]
+    F["Two single-variable moments minus the mixed term"]
+    A -->|reindex| B
+    A -->|reindex| C
+    B -->|substitute| E
+    C -->|substitute| E
+    D -->|distribute| E
+    E -->|combine| F
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,D given
+    class F result

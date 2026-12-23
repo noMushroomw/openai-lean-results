@@ -1,0 +1,23 @@
+flowchart TD
+    A["Square-summable radii"]
+    B["Summable products and expanded squares"]
+    C["Area and flux bounds"]
+    D["The sum of squared errors is nonpositive"]
+    E["Corresponding radii agree"]
+    F["Derivative has modulus one almost everywhere"]
+    G["Modulus one throughout W forces f to be affine"]
+    H["Normalization at infinity"]
+    I["Identity map and equal radii"]
+    A -->|control cross terms| B
+    B -->|complete squares| D
+    C -->|compare| D
+    D -->|each term| E
+    D -->|integral| F
+    F -->|continuity and holomorphicity| G
+    G -->|affine form| I
+    H -->|fix coefficients| I
+    E -->|retain equalities| I
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,C,H given
+    class I result

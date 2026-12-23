@@ -1,0 +1,19 @@
+flowchart TD
+    A["Defect at the origin tends to zero"]
+    B["D controls second derivatives of vD"]
+    C["Dividing by √D at the origin gives a vanishing limit"]
+    D["Inverse profile equation"]
+    E["Normalized Laplacian identity for the tensor"]
+    F["Tensor second derivatives converge"]
+    G["Each limiting component is harmonic"]
+    A -->|choose weight| B
+    A -->|scale| C
+    B -->|vanish| C
+    D -->|commute derivatives| E
+    C -->|right hand side| E
+    E -->|take limit| G
+    F -->|finite sum| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,D,F given
+    class G result

@@ -1,0 +1,21 @@
+flowchart TD
+    A["Positive radii and compact support"]
+    B["Reverse the index with k = m−j"]
+    C["H controls negative directional parts"]
+    D["J bounds endpoint gradients and mean differences"]
+    E["Sum by label over all levels"]
+    F["Match each weight to m and k"]
+    G["Combine with factors 12 and 48"]
+    A -->|scales| B
+    A -->|directions| C
+    A -->|endpoints| D
+    B -->|marginals| E
+    B -->|weights| F
+    C -->|interchange| E
+    D -->|weighted bound| F
+    E -->|first term| G
+    F -->|second term| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

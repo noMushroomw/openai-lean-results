@@ -1,0 +1,20 @@
+flowchart TD
+    A["Negative real part dominates the imaginary part in magnitude"]
+    B["Choose t with (−Re z)t = 2"]
+    C["Exponential has modulus D"]
+    D["Denominator at least D−1 ≥ 2"]
+    E["Exponential bounded by D on the interval"]
+    F["‖z‖ ≤ 2(−Re z)"]
+    G["Ratio at most 8/‖z‖"]
+    A -->|positive time| B
+    B -->|fix modulus| C
+    C -->|reverse triangle| D
+    B -->|interval bound| E
+    A -->|sector| F
+    D -->|denominator| G
+    E -->|numerator| G
+    F -->|convert| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

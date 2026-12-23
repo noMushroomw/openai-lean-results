@@ -1,0 +1,16 @@
+flowchart TD
+    A["μ ≤ m and V ≥ 0"]
+    B["Lower the base of the power"]
+    C["Use the lower bound for co"]
+    D["Use the upper bound for cc and W ≥ 0"]
+    E["Same positive factor on both sides"]
+    F["Cancel the common factor"]
+    A -->|monotonicity| B
+    B -->|nonnegative multiplier| C
+    C -->|left side| E
+    D -->|right side| E
+    E -->|preserve order| F
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,D given
+    class F result

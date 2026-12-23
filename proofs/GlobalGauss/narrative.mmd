@@ -1,0 +1,20 @@
+flowchart TD
+    A["Vary time and initial data"]
+    B["Position and velocity in one chart"]
+    C["Coordinate equations of motion"]
+    D["Initial squared speed has derivative e"]
+    E["Coordinate pairing has derivative e/2"]
+    F["Chart differential agrees with the slice derivative"]
+    G["Recover the intrinsic pairing"]
+    A -->|local coordinates| B
+    B -->|time derivative| C
+    B -->|energy conservation| D
+    C -->|evolution| E
+    D -->|parameter derivative| E
+    B -->|chain rule| F
+    E -->|local equality| G
+    F -->|identify vectors| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

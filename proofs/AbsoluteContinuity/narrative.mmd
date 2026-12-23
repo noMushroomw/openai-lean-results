@@ -1,0 +1,20 @@
+flowchart TD
+    A["Fix a compact null set and r"]
+    B["Choose an open neighborhood of small area"]
+    C["Take the limit in n then shrink area then r"]
+    D["Exclude singular mass"]
+    E["Approximate by finite ranges of radii"]
+    F["Use one ultrafilter for three directions"]
+    G["Subtract the common density in each coordinate"]
+    H["Extend by linearity and obtain 8C₀"]
+    A -->|neighborhood| B
+    B -->|split| C
+    C -->|absolute continuity| D
+    D -->|densities| F
+    E -->|same sequence| F
+    F -->|cancel common term| G
+    G -->|combine| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,E given
+    class H result

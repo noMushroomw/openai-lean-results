@@ -1,0 +1,18 @@
+flowchart TD
+    A["Low scales k ≤ j−L"]
+    B["Distance j−L−k"]
+    C["High scales k ≥ j+L"]
+    D["Distance k−j−L"]
+    E["Distinct natural numbers on each side"]
+    F["Bound by a full geometric series"]
+    G["At most 4/3 times the boundary weight per side"]
+    A -->|count left| B
+    C -->|count right| D
+    B -->|injective| E
+    D -->|injective| E
+    E -->|fill gaps| F
+    F -->|ratio one quarter| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,C given
+    class G result

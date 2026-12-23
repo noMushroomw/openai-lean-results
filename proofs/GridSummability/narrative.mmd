@@ -1,0 +1,21 @@
+flowchart TD
+    A["Nonnegative square-summable sequences"]
+    B["Products are summable"]
+    C["Original products dominate capped products"]
+    D["Each capped product tends to zero"]
+    E["The infinite sum tends to zero"]
+    F["Add over the finite set P"]
+    G["The term h²·#F tends to zero"]
+    H["The final bound tends to zero"]
+    A -->|bound by squares| B
+    A -->|cap amplitudes| C
+    B -->|summable bound| C
+    C -->|domination| E
+    D -->|termwise limit| E
+    E -->|finite sum| F
+    F -->|add| H
+    G -->|add| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,D,G given
+    class H result

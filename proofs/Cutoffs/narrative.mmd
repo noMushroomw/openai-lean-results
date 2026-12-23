@@ -1,0 +1,19 @@
+flowchart TD
+    A["Multiply by r⁴"]
+    B["Bound the Laplacian term by Qt²"]
+    C["Write the drift bound in quadratic and cubic terms"]
+    D["Upper bound for t⁴"]
+    E["Absorb the cubic term using a square"]
+    F["Bound t² by contradiction"]
+    G["Recover the bound for r²w"]
+    A -->|laplacian| B
+    A -->|drift| C
+    B -->|combine| D
+    C -->|combine| D
+    D -->|complete square| E
+    E -->|compare| F
+    F -->|substitute| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result

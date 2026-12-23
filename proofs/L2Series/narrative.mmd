@@ -1,0 +1,18 @@
+flowchart TD
+    A["Take the L² classes Fₙ"]
+    B["The norms of Fₙ are summable"]
+    C["Bound the norm of the sum in L²"]
+    D["All representatives agree with gₙ on one set of full measure"]
+    E["The two sums agree almost everywhere"]
+    F["Bound the norm of the pointwise sum"]
+    A -->|preserve norms| B
+    B -->|triangle inequality| C
+    A -->|countable intersection| D
+    B -->|summability| E
+    D -->|replace terms| E
+    C -->|norm bound| F
+    E -->|transfer| F
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class F result

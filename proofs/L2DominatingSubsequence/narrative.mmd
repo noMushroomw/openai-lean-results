@@ -1,0 +1,19 @@
+flowchart TD
+    A["L² errors tend to zero"]
+    B["Choose σ(n) ≥ n with error at most 2⁻ⁿ"]
+    C["The sum of absolute errors lies in L²"]
+    D["Absolute errors are summable almost everywhere"]
+    E["Add the absolute value of g"]
+    F["Take a nonnegative measurable representative"]
+    G["One bound for every n almost everywhere"]
+    A -->|choose indices| B
+    B -->|sum norms| C
+    B -->|pointwise convergence| D
+    C -->|construct bound| E
+    E -->|take representative| F
+    F -->|substitute| G
+    D -->|bound each term| G
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class G result
