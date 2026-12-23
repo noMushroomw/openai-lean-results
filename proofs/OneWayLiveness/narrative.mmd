@@ -1,0 +1,26 @@
+flowchart TD
+    A["Nonempty relational product"]
+    B["Guess a path through the letters"]
+    C["One machine with h + 3 states"]
+    D["Reduce deterministic acceptance to reachability"]
+    E["Encode cells by port pairings"]
+    F["Recover all relations from contexts"]
+    G["Bound the total rank drop"]
+    H["Force a drop at every new edge"]
+    I["Exponential lower bound on ports"]
+    J["Both state bounds for both conventions"]
+    A -->|witness| B
+    B -->|track the current point| C
+    A -->|test a recognizer| D
+    D -->|tours| E
+    E -->|compose| F
+    F -->|common support| G
+    F -->|smaller instance| H
+    G -->|sum| I
+    H -->|sum| I
+    C -->|upper bound| J
+    I -->|count ports| J
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class J result

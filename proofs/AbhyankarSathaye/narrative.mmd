@@ -1,0 +1,21 @@
+flowchart TD
+    A["Start with h, u, v, w"]
+    B["Build a shifted cusp identity"]
+    C["On F = 0 choose two plane coordinates"]
+    D["Lift using one free parameter"]
+    E["The quotient is a polynomial ring"]
+    F["On F = -1 find a critical point"]
+    G["The chain rule rules out a coordinate"]
+    H["Keep both properties in every dimension n ≥ 4"]
+    A -->|expand| B
+    B -->|specialize| C
+    C -->|solve| D
+    D -->|invert| E
+    B -->|differentiate| F
+    F -->|contradict| G
+    E -->|adjoin variables| H
+    G -->|extend the point| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class H result

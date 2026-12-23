@@ -1,10 +1,25 @@
 # OpenAI Math · Proofs in Graphs
 
-**46 original Lean modules with illustrated proof guides by Graph Narrative Agent.**
+**6 official main results and 46 guides to individual lemmas.** Each guide pairs an original Lean file with an English explanation and a proof diagram. Open a main result to follow the construction through every project module it imports.
 
-Choose a question, follow the reasoning in the diagram, then open the exact lines of Lean that prove it. Each guide highlights a small number of declarations in one complete file from [OpenAI Math](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean).
+## Main results
 
-## Three places to start
+These targets are listed by their full declaration names in the [OpenAI Math catalog](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/formalization.yaml). The module count includes the file containing the main theorem. Each guide links to the complete dependency list at the same revision.
+
+| Proof guide | Original declaration | Modules |
+|---|---|---:|
+| [A polynomial with an affine zero fiber that is not a coordinate](proofs/AbhyankarSathaye/README.md) | [Counterexample.lean](proofs/AbhyankarSathaye/Counterexample.lean#L35-L41) | 15 |
+| [Why a two-way deterministic machine still needs many states](proofs/OneWayLiveness/README.md) | [Main.lean](proofs/OneWayLiveness/Main.lean#L10-L16) | 16 |
+| [Two models at the Hanf number, one isomorphism type in the tail](proofs/CHObstruction/README.md) | [Main.lean](proofs/CHObstruction/Main.lean#L233-L240) | 15 |
+| [A geometric action obstructed by three braid chains](proofs/ArtinCAT0/README.md) | [Main.lean](proofs/ArtinCAT0/Main.lean#L53-L61) | 20 |
+| [Twelve points on a circle defeat fifty colors](proofs/GrahamSpherical/README.md) | [Main.lean](proofs/GrahamSpherical/Main.lean#L23-L27) | 18 |
+| [Bounding the average sensitivity of a polynomial threshold](proofs/GotsmanLinial/README.md) | [Main.lean](proofs/GotsmanLinial/Main.lean#L123-L125) | 22 |
+
+## Selected lemmas
+
+The following guides focus on individual arguments within their original modules. They are listed separately from the official main results.
+
+### Three places to start
 
 | Question | What to watch for |
 |---|---|
@@ -12,7 +27,7 @@ Choose a question, follow the reasoning in the diagram, then open the exact line
 | [Why do two shortest paths agree?](proofs/SprayMinimizerUnique/README.md) | An exact distance across the meeting point rules out a corner. |
 | [How can one point avoid countably many closed sets?](proofs/Configurations/README.md) | One algebra map handles every forbidden set at once. |
 
-## Proof library
+### How to read a guide
 
 Blue boxes mark starting facts or constructions. Follow the arrows to see how the proof reaches the green conclusion. Each folder contains a Lean file, a guide with a rendered diagram, and the editable Mermaid graph.
 
@@ -94,6 +109,6 @@ Blue boxes mark starting facts or constructions. Follow the arrows to see how th
 
 ## Source and verification
 
-Each Lean file matches the corresponding Git blob in [OpenAI Math at 25d68c0](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean). The modules were checked with Lean 4.34.1 in the original project environment. To compile a proof, follow the [project build instructions](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/README.md) at that revision. The files rely on imports from the full project.
+Each Lean file matches the corresponding Git blob in [OpenAI Math at 25d68c0](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean). The main results and their project dependencies were compiled locally with Lean 4.34.1 and the pinned Mathlib version. The theorem types and definitions they reference were compared against the official challenge files. These are local checks, not an official Comparator run. To compile a proof, follow the [project build instructions](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/README.md) at that revision. The files rely on imports from the full project.
 
 Graph Narrative Agent produced the English explanations and diagrams. Lean checks the formal proofs. The guides are reading aids and can be checked against the linked declarations. This is an independent project. The original Lean sources are distributed under the [Apache License 2.0](UPSTREAM_LICENSE).

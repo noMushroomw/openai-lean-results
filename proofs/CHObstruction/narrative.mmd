@@ -1,0 +1,24 @@
+flowchart TD
+    A["Arrays of bits over an ordered base"]
+    B["Finite translations and strong embeddings"]
+    C["Small strong submodels and unions"]
+    D["An abstract elementary class with countable LS number"]
+    E["Two different base sizes at the endpoint"]
+    F["Homogeneous finite samples at the tail"]
+    G["Collapse rules out uncountable bases"]
+    H["Align two countable bases and cancel bit differences"]
+    I["Two models at the endpoint and categoricity in the tail"]
+    A -->|compare presentations| B
+    B -->|close supports| C
+    C -->|verify axioms| D
+    A -->|code diagrams| E
+    A -->|color tuples| F
+    F -->|compatible diagrams| G
+    G -->|back to countable orders| H
+    D -->|class| I
+    E -->|nonuniqueness| I
+    H -->|uniqueness and existence| I
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class I result

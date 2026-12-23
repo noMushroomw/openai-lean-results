@@ -1,0 +1,28 @@
+flowchart TD
+    A["Three chains and two extra generators"]
+    B["The triangle Artin group is a common centralizer"]
+    C["Assume a geometric action"]
+    D["Restrict to a displacement sublevel set"]
+    E["Stable lengths give a pairing"]
+    F["All three braid ratios exceed one half"]
+    G["Six sectors and two fillings of one boundary"]
+    H["The inner winding count is one"]
+    I["Folding and separation force zero"]
+    J["The explicit matrix has no such action"]
+    A -->|amalgam normal form| B
+    B -->|identify the subgroup| D
+    C -->|inherit the action| D
+    C -->|compare orbit lengths| E
+    A -->|forty strands| F
+    E -->|bound the central twists| F
+    D -->|same lengths| G
+    F -->|strict ratios| G
+    G -->|mirror coordinates| H
+    G -->|cancel faces| I
+    H -->|contradiction| J
+    I -->|contradiction| J
+    A -->|entry conditions| J
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class J result

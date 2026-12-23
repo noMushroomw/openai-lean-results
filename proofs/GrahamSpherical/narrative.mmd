@@ -1,0 +1,23 @@
+flowchart TD
+    A["A transcendental parameter t"]
+    B["Two rotations of a square"]
+    C["Twelve distinct points on one circle"]
+    D["A derivation with prescribed speed"]
+    E["Distances force a common affine frame"]
+    F["A weighted energy sum equal to eight"]
+    G["Integer rounding rules out equal colors"]
+    H["A spherical set without the Ramsey property"]
+    A -->|half-angle formulas| B
+    B -->|bound the coordinates| C
+    A -->|extend from a basis| D
+    C -->|recover inner products| E
+    B -->|opposite rotations| F
+    D -->|differentiate| F
+    E -->|cancel frame terms| F
+    F -->|reduce modulo fifty| G
+    G -->|every dimension| H
+    C -->|witness| H
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class H result

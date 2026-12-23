@@ -1,0 +1,25 @@
+flowchart TD
+    A["Perturb the polynomial without changing its signs"]
+    B["Multiply the sign by parity"]
+    C["Grade the weighted Walsh spaces"]
+    D["Coordinate multiplication changes degree by at most one"]
+    E["Count sensitive edges by an anticommutator"]
+    F["Low degree forces blocks to vanish"]
+    G["Couple two binomial variables"]
+    H["Bound their squared displacement"]
+    I["Average sensitivity at most eight times d times square root of n"]
+    A -->|signs| B
+    A -->|positive weights| C
+    C -->|adjacent blocks| D
+    B -->|same-sign edges| E
+    D -->|commutator estimates| E
+    B -->|parity| F
+    C -->|pair the spaces| F
+    F -->|one-sided bound| G
+    G -->|potential function| H
+    E -->|factor two| I
+    H -->|factor four| I
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class I result
