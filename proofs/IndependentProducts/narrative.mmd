@@ -1,0 +1,30 @@
+flowchart TD
+    A["Independent coordinate on each edge"]
+    B["Products along finite paths"]
+    C["Unit vectors in the closed span"]
+    D["Fixed positive step size"]
+    E["Orthogonal sibling increments in L²"]
+    F["Weakly null increments in the span"]
+    G["Infinite dimension"]
+    H["Approximation in finite codimension"]
+    I["Growth along a selected direction"]
+    J["A child with a uniform gain"]
+    K["No equivalent AUC norm on this infinite space"]
+    A -->|multiply distinct coordinates| B
+    B -->|use positivity and mean one| C
+    C -->|separate the new edge| D
+    B -->|center the last factor| E
+    E -->|extend the test functional| F
+    D -->|excludes norm convergence| G
+    F -->|gives weak convergence| G
+    F -->|pass to the quotient| H
+    D -->|controls the step| J
+    H -->|approximates the increment| J
+    I -->|supplies growth| J
+    C -->|bounds every path| K
+    G -->|gives infinite dimension| K
+    J -->|iterate the gain| K
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,I given
+    class K result

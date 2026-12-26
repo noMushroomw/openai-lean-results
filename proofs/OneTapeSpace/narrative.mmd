@@ -1,0 +1,26 @@
+flowchart TD
+    A["A capped run and its access promise"]
+    B["A partition with few crossings"]
+    C["A bounded number of visits"]
+    D["A unique valid history"]
+    E["Local equations for bits of that history"]
+    F["Homogeneous extension of word functions"]
+    G["Three shared vector slots"]
+    H["A bound on suspended frames"]
+    I["A uniform stack implementation"]
+    J["One simulator for every promised input"]
+    A -->|count each step over all offsets| B
+    B -->|charge unfinished visits to crossings| C
+    C -->|replay each block| D
+    D -->|sum over candidate suffixes| E
+    E -->|multiply local factors| G
+    F -->|extract the leading coefficient| G
+    G -->|distinguish the two kinds of calls| H
+    A -->|simulate legal queries| I
+    H -->|bound the live storage| I
+    I -->|compile stacks to tapes| J
+    B -->|scan the offsets| J
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,F given
+    class J result

@@ -1,0 +1,30 @@
+flowchart TD
+    A["Closed two-sided star ideal"]
+    B["Hereditary positive cone"]
+    C["Zero or infinity weight"]
+    D["Finite ideal of an extended trace"]
+    E["Ideals correspond to idempotent traces"]
+    F["Additive equivalence of trace cones"]
+    G["Order isomorphism of ideals"]
+    H["Positive cutoffs and lower semicontinuity"]
+    I["Unique canonical limit"]
+    J["Scalar multiples tend to the zero-ideal weight"]
+    K["Two limits on the target cone"]
+    L["The zero ideal is transported exactly"]
+    A -->|use an approximate identity| B
+    B -->|checks additivity| C
+    C -->|recover the original ideal| E
+    D -->|close the finite domain| E
+    E -->|encode inclusion by addition| G
+    F -->|preserves idempotents| G
+    H -->|recover values by a supremum| I
+    E -->|identify the limiting weight| J
+    F -->|transport convergence and scaling| K
+    J -->|apply on both sides| K
+    G -->|identifies the image weight| L
+    I -->|equates limits| L
+    K -->|provides both candidates| L
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,D,F,H given
+    class L result

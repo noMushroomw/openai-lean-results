@@ -1,0 +1,30 @@
+flowchart TD
+    A["Standard modular data"]
+    B["A closed graph for the half exponential"]
+    C["Reflected data on the commutant"]
+    D["A bounded resolvent lift"]
+    E["Positive matrix kernels"]
+    F["Modular covariance"]
+    G["Positive limsup for the fixed mean"]
+    H["A subsequence with a uniform margin"]
+    I["First spectral filter"]
+    J["Simultaneous finite averages"]
+    K["Four phases per summand"]
+    L["Uniform recovery on the fourfold band"]
+    A -->|use the Tomita core| B
+    B -->|approximate both graph coordinates| C
+    B -->|minimize graph energy and truncate| D
+    D -->|sum weak equations| E
+    C -->|reverse the inclusion| F
+    E -->|take normalized Gaussian averages| F
+    G -->|use translation invariance| H
+    F -->|keeps averages in the algebra| I
+    H -->|retains detection| I
+    I -->|control both second moments| J
+    J -->|bound detection and fourth moments together| K
+    K -->|select a phase after truncation| L
+    I -->|filter once more| L
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,G given
+    class L result

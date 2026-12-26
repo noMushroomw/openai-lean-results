@@ -1,0 +1,32 @@
+flowchart TD
+    A["Words of relations"]
+    B["A machine guessing a path"]
+    C["A proposed complement machine"]
+    D["Four boundary relations per word"]
+    E["Order-reversing map onto relations"]
+    F["Minimal idempotent lifts"]
+    G["Recurrent classes and rectangles"]
+    H["Cost of adding one edge"]
+    I["Bound across nested diagrams"]
+    J["A chain of 4096 edges"]
+    K["Smaller relation problem in a corner"]
+    L["Exponential lower bound for all finite state sets"]
+    A -->|read one edge at a time| B
+    C -->|append an accepting sweep| D
+    B -->|test a pair of endpoints| E
+    D -->|compare diagrams| E
+    E -->|recover invertible permutations| F
+    D -->|factor idempotent crossings| G
+    E -->|excludes zero cost| H
+    G -->|counts lost classes| H
+    G -->|protect surviving classes| I
+    F -->|move endpoints through a hub| J
+    H -->|bound each generator| J
+    I -->|sum losses| J
+    J -->|isolate one new edge| K
+    K -->|double the induction bound| L
+    G -->|at most twice the boundary size| L
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,C given
+    class L result

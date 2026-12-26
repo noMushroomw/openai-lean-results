@@ -1,0 +1,29 @@
+flowchart TD
+    A["Finite graph without a clique of size r"]
+    B["Optimal vertex weights"]
+    C["Sparse random multiplier"]
+    D["Cross-edge bound"]
+    E["Delete edges with little triangle support"]
+    F["Entropy of a walk on directed edges"]
+    G["Coupled labels and vertex copies"]
+    H["Uniform triangle bound"]
+    I["Cheap closed neighborhood"]
+    J["Independent set at bounded maximum degree"]
+    K["Logarithmic bound at average degree"]
+    A -->|maximize a potential| B
+    A -->|recurse on a neighborhood| C
+    B -->|compare perturbed weights| D
+    C -->|control internal edges| D
+    D -->|retain the bound| E
+    D -->|controls exceptional rows| F
+    E -->|bounds transition densities| F
+    F -->|choose one low-error time| G
+    G -->|iterate a reduction in scale| H
+    B -->|compute deletion cost| I
+    H -->|control the triangle term| I
+    I -->|recurse on the remaining graph| J
+    J -->|restrict to low-degree vertices| K
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class K result

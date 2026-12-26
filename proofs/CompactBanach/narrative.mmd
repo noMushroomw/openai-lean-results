@@ -1,0 +1,28 @@
+flowchart TD
+    A["Colored strips at arbitrarily fine scales"]
+    B["Sheets in Hilbert space"]
+    C["Uniform covering estimate"]
+    D["A proposed Euclidean embedding"]
+    E["Two derivative bounds on the same sheets"]
+    F["One low-energy periodic block"]
+    G["Too many separated points in a compact ball"]
+    H["Finite witnesses for every budget"]
+    I["Uniform placement in a Banach space"]
+    J["One compact doubling union"]
+    K["No finite-dimensional target works"]
+    A -->|specify allowed coordinates| B
+    B -->|encode the relevant scale| C
+    B -->|differentiate locally| E
+    D -->|normalize distances| E
+    E -->|control both directions| F
+    F -->|compare colors at crossings| G
+    G -->|use compactness of a product| H
+    H -->|use only finitely many coordinates| I
+    C -->|cover the preimages| J
+    I -->|shrink and separate clusters| J
+    H -->|select the forbidden budget| K
+    J -->|restrict a proposed embedding| K
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A,D given
+    class K result

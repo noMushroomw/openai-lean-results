@@ -1,6 +1,12 @@
 # OpenAI Math · Proofs in Graphs
 
-**9 official main results and 46 guides to individual lemmas.** Each guide pairs an original Lean file with an English explanation and a proof diagram. Open a main result to follow the construction through every project module it imports.
+**18 official main results and 46 guides to individual lemmas.** Each folder pairs the original OpenAI Lean file with an English explanation and an editable proof graph. Blue nodes introduce objects or assumptions. Green marks the conclusion. Each arrow names what the next step uses.
+
+## Start with a question
+
+- [Can one compact set defeat every finite-dimensional target?](proofs/CompactBanach/README.md) See why the proof must build the set before it knows the target.
+- [Why does an arbitrarily long path force a contradiction?](proofs/IndependentProducts/README.md) A fixed gain at each step collides with a uniform bound.
+- [Why is complementing a two-way automaton expensive?](proofs/TwoWayComplementation/README.md) Follow a chain of relations until two independent costs add up.
 
 ## Main results
 
@@ -17,6 +23,15 @@ These targets are listed by their full declaration names in the [OpenAI Math cat
 | [Commuting derivations whose common kernel contains no coordinate](proofs/CommutingDerivations/README.md) | [OrdinaryExtraMain.lean](proofs/CommutingDerivations/OrdinaryExtraMain.lean#L25-L85) | 32 |
 | [Two kinds of convexity in the dual of a forest space](proofs/ForestSpace/README.md) | [Main.lean](proofs/ForestSpace/Main.lean#L16-L27) | 20 |
 | [Two ten-dimensional simplices beat one twenty-dimensional simplex](proofs/ProjectionCounterexample/README.md) | [Counterexample.lean](proofs/ProjectionCounterexample/Counterexample.lean#L96-L99) | 41 |
+| [Why independent path products resist convex renorming](proofs/IndependentProducts/README.md) | [WeakNullity.lean](proofs/IndependentProducts/WeakNullity.lean#L203-L206) | 4 |
+| [Why forbidding a clique gives a logarithmic gain in independence](proofs/CliqueFreeLog/README.md) | [Main.lean](proofs/CliqueFreeLog/Main.lean#L22-L27) | 31 |
+| [The cost of complementing a two-way nondeterministic automaton](proofs/TwoWayComplementation/README.md) | [Main.lean](proofs/TwoWayComplementation/Main.lean#L31-L35) | 19 |
+| [How an equivalence of trace cones transports zero ideals](proofs/TraceIdealTransportSupport/README.md) | [IdealTransport.lean](proofs/TraceIdealTransportSupport/IdealTransport.lean#L411-L412) | 3 |
+| [Recovering bounded operators in a fourfold spectral band](proofs/BoundedRecovery/README.md) | [Recovery.lean](proofs/BoundedRecovery/Recovery.lean#L227-L234) | 21 |
+| [Simulating a time-capped single tape in two-fifths power space](proofs/OneTapeSpace/README.md) | [Main.lean](proofs/OneTapeSpace/Main.lean#L39-L43) | 49 |
+| [A nonzero operator with vanishing power growth and a transitive commutant](proofs/BackwardIntertwiners/README.md) | [AlgebraCorollary.lean](proofs/BackwardIntertwiners/AlgebraCorollary.lean#L78-L80) | 23 |
+| [One compact doubling set that defeats every finite-dimensional target](proofs/CompactBanach/README.md) | [CompactBanach.lean](proofs/CompactBanach/CompactBanach.lean#L20-L24) | 28 |
+| [Covering the exceptions to Talagrand’s discrete convexity theorem](proofs/TalagrandDiscreteConvexity/README.md) | [Main.lean](proofs/TalagrandDiscreteConvexity/Main.lean#L61-L64) | 36 |
 
 ## Selected lemmas
 
@@ -29,10 +44,6 @@ The following guides focus on individual arguments within their original modules
 | [Why do the mixed terms vanish?](proofs/FiniteMean/README.md) | A single average cancels a cross term before the second average begins. |
 | [Why do two shortest paths agree?](proofs/SprayMinimizerUnique/README.md) | An exact distance across the meeting point rules out a corner. |
 | [How can one point avoid countably many closed sets?](proofs/Configurations/README.md) | One algebra map handles every forbidden set at once. |
-
-### How to read a guide
-
-Blue boxes mark starting facts or constructions. Follow the arrows to see how the proof reaches the green conclusion. Each folder contains a Lean file, a guide with a rendered diagram, and the editable Mermaid graph.
 
 ### Open sets, grids and series
 
@@ -112,6 +123,6 @@ Blue boxes mark starting facts or constructions. Follow the arrows to see how th
 
 ## Source and verification
 
-Each Lean file matches the corresponding Git blob in [OpenAI Math at 25d68c0](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean). The main results and their project dependencies were compiled locally with Lean 4.34.1 and the pinned Mathlib version. The theorem types and definitions they reference were compared against the official challenge files. These are local checks, not an official Comparator run. To compile a proof, follow the [project build instructions](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/README.md) at that revision. The files rely on imports from the full project.
+Each Lean file matches the corresponding Git blob in [OpenAI Math at 25d68c0](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/lean). The main results and their project dependencies were compiled locally with Lean 4.34.1 and the pinned Mathlib version. The theorem types and definitions they reference were compared against the official challenge files. These checks ran locally. We did not run the full official Comparator. To compile a proof, follow the [project build instructions](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/README.md) at that revision. The files rely on imports from the full project.
 
-Graph Narrative Agent produced the English explanations and diagrams. Lean checks the formal proofs. The guides are reading aids and can be checked against the linked declarations. This is an independent project. The original Lean sources are distributed under the [Apache License 2.0](UPSTREAM_LICENSE).
+The English explanations and diagrams draw on [Graph Narrative Agent](https://github.com/noMushroomw/graph_narrative_agent) runs on the original proofs. Lean checks the formal proofs. The guides are reading aids and can be checked against the linked declarations. This is an independent project. The original Lean sources are distributed under the [Apache License 2.0](UPSTREAM_LICENSE).

@@ -1,0 +1,32 @@
+flowchart TD
+    A["Addition on the 2-adic integers"]
+    B["Two sequences of convex weights"]
+    C["A nonzero forward shift"]
+    D["Vanishing roots of power norms"]
+    E["Backward shift across fibers"]
+    F["Vanishing correlations"]
+    G["Contact points of convex envelopes"]
+    H["Strict order of fiber supports"]
+    I["An ergodic intersection"]
+    J["Transitivity on the model space"]
+    K["One operator on the prescribed Hilbert space"]
+    A -->|encode residues| B
+    B -->|take successive ratios| C
+    C -->|multiply consecutive coefficients| D
+    A -->|translate the base| E
+    B -->|normalize an intertwiner| E
+    C -->|test powers against orthogonal vectors| F
+    B -->|dominate both tails| G
+    F -->|rule out an isolated nonzero term| H
+    G -->|prevent cancellation| H
+    A -->|brings positive sets together| I
+    E -->|lowers a coordinate| I
+    H -->|requires strict order| J
+    I -->|violates that order| J
+    D -->|preserves decay| K
+    J -->|pull invariant subspaces back| K
+    C -->|rules out the zero operator| K
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class K result

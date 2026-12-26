@@ -1,0 +1,30 @@
+flowchart TD
+    A["A family of density at least one minus two to the minus 75"]
+    B["Coupled rows with correct marginals"]
+    C["A union equal to the whole ground set"]
+    D["A denser union law at parameter q"]
+    E["Squared coefficients"]
+    F["Global weighted mass at most one"]
+    G["Local mass inside each exception"]
+    H["Buckets of uniform sets"]
+    I["Remove high-degree subsets"]
+    J["Sample pairs and cover missed tuples"]
+    K["Affordable cover at the original parameter"]
+    L["One cover for every exceptional set"]
+    A -->|bound the chance of a bad row| B
+    B -->|designate one row when Lp is large| C
+    B -->|choose at most one row when Lp is small| D
+    D -->|use the family of unions| E
+    E -->|expand a diagonal identity| F
+    E -->|sum over arrays of 32 rows| G
+    F -->|bound the number of edges| H
+    H -->|pay for heavy generators| I
+    I -->|bound the cost of extensions| J
+    G -->|forces a heavy set or dense bucket| K
+    J -->|supplies generators| K
+    C -->|allows the empty cover| L
+    K -->|flatten the unions| L
+    classDef given fill:#EAF2FC,stroke:#326392,color:#112F4D
+    classDef result fill:#CEF3E5,stroke:#15735B,color:#133C32
+    class A given
+    class L result
